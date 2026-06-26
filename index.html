@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atletismo Criativo</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background: linear-gradient(135deg,#0b1020,#1b2a40);
+  overflow:hidden;
+  color:white;
+  text-align:center;
+}
+
+h1{
+  margin-top:15px;
+  color:#ff4d6d;
+}
+
+/* PISTA */
+.track{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  height:160px;
+  background: repeating-linear-gradient(
+    90deg,
+    #444,
+    #444 25px,
+    #666 25px,
+    #666 50px
+  );
+}
+
+/* CORAÇÃO */
+.heart{
+  width:70px;
+  height:70px;
+  background:red;
+  position:absolute;
+  top:70px;
+  left:50%;
+  transform:translateX(-50%) rotate(45deg);
+  animation:pulse 1s infinite;
+}
+
+.heart::before,
+.heart::after{
+  content:"";
+  width:70px;
+  height:70px;
+  background:red;
+  border-radius:50%;
+  position:absolute;
+}
+
+.heart::before{ top:-35px; left:0; }
+.heart::after{ left:-35px; top:0; }
+
+/* CORREDORES */
+.runner{
+  width:20px;
+  height:20px;
+  background:yellow;
+  border-radius:50%;
+  position:absolute;
+  bottom:60px;
+  left:-50px;
+  animation:run 3s linear infinite;
+}
+
+.runner2{
+  width:20px;
+  height:20px;
+  background:hotpink;
+  border-radius:50%;
+  position:absolute;
+  bottom:90px;
+  left:-80px;
+  animation:run 2.6s linear infinite;
+}
+
+/* SALTO */
+.jumper{
+  width:25px;
+  height:25px;
+  background:cyan;
+  border-radius:50%;
+  position:absolute;
+  bottom:160px;
+  left:20%;
+  animation:jump 1s infinite;
+}
+
+/* ANIMAÇÕES */
+@keyframes run{
+  0%{ transform:translateX(0); }
+  100%{ transform:translateX(120vw); }
+}
+
+@keyframes jump{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-70px); }
+}
+
+@keyframes pulse{
+  0%,100%{ transform:translateX(-50%) rotate(45deg) scale(1); }
+  50%{ transform:translateX(-50%) rotate(45deg) scale(1.2); }
+}
+
+.text{
+  position:absolute;
+  top:160px;
+  width:100%;
+  font-size:14px;
+  opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<h1>❤️ Atletismo & Emoção ❤️</h1>
+
+<div class="heart"></div>
+
+<div class="text">
+Velocidade • Força • Superação 🏃‍♀️🏃‍♂️
+</div>
+
+<div class="runner"></div>
+<div class="runner2"></div>
+<div class="jumper"></div>
+
+<div class="track"></div>
+
+</body>
+</html>
